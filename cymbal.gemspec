@@ -1,6 +1,7 @@
 Gem::Specification.new do |s|
   s.name        = 'cymbal'
-  s.version     = '2.0.0'
+  s.version     = ENV.fetch('GEM_VERSION', '0.0.0.dev').delete_prefix('v')
+
   s.required_ruby_version = '>= 2.6'
 
   s.summary     = 'Converts hash keys from strings to symbols'
